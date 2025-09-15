@@ -1,0 +1,19 @@
+* {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+body {
+  overflow-x: hidden;
+}
+.v-icon,
+.v-label {
+  color: #1976d2 !important;
+}
+.v-data-table-header__content span {
+  color: #1976d2 !important;
+  font-weight: bold !important;
+}
+.v-field__input {
+  color: #1976d2 !important;
+}
